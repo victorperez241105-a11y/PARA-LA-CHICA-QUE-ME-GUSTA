@@ -1,0 +1,116 @@
+<html lang="es"></html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🌟 PARA LA CACHETONA MAS HERMOSA  🌟</title>
+<style>
+body {
+background: linear-gradient(135deg, #ffb3d9, #ffd6e8);
+font-family: 'Trebuchet MS', sans-serif;
+text-align: center;
+overflow: hidden;
+padding-top: 70px;
+}
+h1 {
+color: #c2185b;
+font-size: 2.7rem;
+text-shadow: 2px 2px 10px white;
+}
+.card {
+background: rgba(255,255,255,0.85);
+width: 85%;
+max-width: 450px;
+margin: auto;
+padding: 25px;
+border-radius: 25px;
+backdrop-filter: blur(10px);
+box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+animation: aparecer 1.2s ease-in-out;
+}
+@keyframes aparecer {
+from { opacity: 0; transform: scale(0.9); }
+to { opacity: 1; transform: scale(1); }
+}
+button {
+background: #c2185b;
+color: white;
+border: none;
+padding: 14px 22px;
+margin: 10px;
+border-radius: 12px;
+font-size: 1.1rem;
+cursor: pointer;
+transition: 0.3s;
+}
+button:hover {
+transform: scale(1.1);
+}
+#mensajeFinal {
+margin-top: 20px;
+font-size: 1.4rem;
+color: #a30046;
+font-weight: bold;
+}
+.corazon {
+position: absolute;
+color: #ff1a75;
+font-size: 25px;
+animation: flotar 5s infinite ease-in;
+}
+@keyframes flotar {
+0% { transform: translateY(0) scale(1); opacity: 1; }
+100% { transform: translateY(-150px) scale(1.8); opacity: 0; }
+}
+</style>
+</head>
+<body>
+
+
+<h1>Para Anyela ❤️</h1>
+
+
+<div class="card">
+<p style="font-size: 1.3rem;">Tengo algo único, hecho solo para ti...</p>
+<h2>¿Quieres ser mi enamorada? 💖</h2>
+
+
+<button onclick="respuestaSi()">Sí ✨</button>
+<button onclick="respuestaSi()">Obviamente que sí 💕</button>
+<button id="btnNo" onclick="evitarNo()" onmouseover="evitarNo()">No 😢</button>
+
+
+<p id="mensajeFinal"></p>
+</div>
+
+
+<script>
+function respuestaSi() {
+document.getElementById("mensajeFinal").innerHTML = "💘 ¡sabia que dirias que si cachetona, te quiero mucho y por cierto ya deja de ignorarme que me estreso!";
+crearCorazones();
+}
+
+
+function evitarNo() {
+const btn = document.getElementById("btnNo");
+btn.style.position = "absolute";
+btn.style.left = Math.random() * (window.innerWidth - 100) + "px";
+btn.style.top = Math.random() * (window.innerHeight - 50) + "px";
+}
+
+
+function crearCorazones() {
+for (let i = 0; i < 20; i++) {
+const corazon = document.createElement("div");
+corazon.classList.add("corazon");
+corazon.innerHTML = "❤";
+corazon.style.left = Math.random() * window.innerWidth + "px";
+corazon.style.top = (window.innerHeight - 20) + "px";
+document.body.appendChild(corazon);
+setTimeout(() => corazon.remove(), 5000);
+}
+}
+</script>
+
+
+</body>
+</html>
